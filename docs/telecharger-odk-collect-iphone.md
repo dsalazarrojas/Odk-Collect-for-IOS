@@ -19,8 +19,10 @@ L'application officielle ODK Collect n'est disponible que sur Android. **GIC Col
 - **Connexion directe aux serveurs :** Compatible avec KoboToolbox, ODK Central, ONA et serveurs OpenRosa.
 - **+84 000 modèles XLSForm gratuits :** Téléchargez des formulaires prêts à l'emploi sur [forms.gic.mx](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=fr_landing).
 
-## Ressources utiles
+## Ressources utiles & Suite GIC XLSForm (iOS)
 
+- [GIC XLSForm Creation (iOS) — Créer et éditer des formulaires XLSForm sur iPhone/iPad](https://apps.apple.com/us/app/gic-xlsform-creation/id6754113283)
+- [GIC XLSForm Recovery (iOS) — Récupérer des données XLSForm/ODK](https://apps.apple.com/us/app/gic-xlsform-recovery/id6754117644)
 - [Toutes les fonctionnalités de GIC Collect (English)](https://gic.mx/Odk-Collect-for-IOS/GIC%20Collect%20features.html)
 - [Manuel d'utilisation (English)](https://gic.mx/GICCollectManualEnglish/ManualGICCollectEnglish.html)
 - [Manual de usuario (Español)](https://gic.mx/GICCollectManualEspanol/ManualGICCollectEspanol.html)

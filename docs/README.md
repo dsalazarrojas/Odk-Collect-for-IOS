@@ -32,6 +32,13 @@ Please let us know of any bugs you find when you test your forms. Also please se
 
 [https://apps.apple.com/mx/app/gic-collect/id1485932698](https://apps.apple.com/mx/app/gic-collect/id1485932698)
 
+# Complete GIC XLSForm Suite for iOS
+
+- **GIC Collect (iOS)** — Offline ODK Collect & KoboToolbox compatible field data collection: [App Store](https://apps.apple.com/us/app/gic-collect/id1485932698)
+- **GIC XLSForm Creation (iOS)** — Build, edit, and export XLSForms directly on iPhone & iPad: [App Store](https://apps.apple.com/us/app/gic-xlsform-creation/id6754113283)
+- **GIC XLSForm Recovery (iOS)** — Recover stuck or damaged XLSForm/ODK survey data from iOS devices: [App Store](https://apps.apple.com/us/app/gic-xlsform-recovery/id6754117644)
+- **GIC Forms Library (Free Web)** — 84,000+ ready-to-use XLSForm templates: [forms.gic.mx](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=suite)
+
 # Contact
 
 Please contact me in any one of the methods below if you have questions or comments. If you'd like to review the app please drop me a line and I'll shoot you a promo code. Other than that, please enjoy the app!

@@ -5,7 +5,7 @@ description: "Download GIC Collect for iOS (iPhone & iPad): offline ODK Collect 
 
 # GIC Collect for iOS — ODK Collect & XLSForm Features
 
-[Download GIC Collect on the App Store (iPhone & iPad)](https://apps.apple.com/us/app/gic-collect/id1485932698) · [Browse 84,000+ Free XLSForm Templates](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=features) · [GIC Collect examples](https://github.com/dsalazarrojas/Odk-Collect-for-IOS/tree/master/examples)
+[Download GIC Collect (iOS)](https://apps.apple.com/us/app/gic-collect/id1485932698) · [GIC XLSForm Creation (iOS)](https://apps.apple.com/us/app/gic-xlsform-creation/id6754113283) · [GIC XLSForm Recovery (iOS)](https://apps.apple.com/us/app/gic-xlsform-recovery/id6754117644) · [84,000+ Free XLSForm Templates](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=features) · [GIC Collect examples](https://github.com/dsalazarrojas/Odk-Collect-for-IOS/tree/master/examples)
 
 # Download the app from the Apple App Store
 
