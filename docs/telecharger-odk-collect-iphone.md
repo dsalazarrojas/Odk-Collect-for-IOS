@@ -1,0 +1,28 @@
+---
+title: "Télécharger ODK Collect pour iPhone et iPad (iOS) — GIC Collect"
+description: "ODK Collect n'existe pas sur iOS : téléchargez GIC Collect sur l'App Store pour collecter vos formulaires XLSForm hors ligne sur iPhone et iPad (compatible KoboToolbox, ODK Central et ONA)."
+lang: fr
+---
+
+# Télécharger ODK Collect pour iPhone et iPad (iOS) : GIC Collect
+
+L'application officielle ODK Collect n'est disponible que sur Android. **GIC Collect** est l'application iOS (iPhone et iPad) compatible avec **ODK Collect**, **KoboToolbox**, **ODK Central**, **ONA** et les formulaires **XLSForm** — même **sans connexion Internet**.
+
+## Télécharger GIC Collect sur l'App Store
+
+👉 **[Télécharger GIC Collect pour iPhone et iPad (App Store)](https://apps.apple.com/us/app/gic-collect/id1485932698)**
+
+## Ce que vous pouvez faire avec GIC Collect sur iOS
+
+- **Collecte hors ligne (offline) :** Remplissez vos enquêtes et inspections sur le terrain sans réseau, puis synchronisez dès que vous retrouvez une connexion.
+- **Compatible XLSForm & ODK :** Logique conditionnelle (skip logic), groupes répétitifs, calculs, contraintes, questions obligatoires, photos, GPS et signatures.
+- **Connexion directe aux serveurs :** Compatible avec KoboToolbox, ODK Central, ONA et serveurs OpenRosa.
+- **+84 000 modèles XLSForm gratuits :** Téléchargez des formulaires prêts à l'emploi sur [forms.gic.mx](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=fr_landing).
+
+## Ressources utiles
+
+- [Toutes les fonctionnalités de GIC Collect (English)](https://gic.mx/Odk-Collect-for-IOS/GIC%20Collect%20features.html)
+- [Manuel d'utilisation (English)](https://gic.mx/GICCollectManualEnglish/ManualGICCollectEnglish.html)
+- [Manual de usuario (Español)](https://gic.mx/GICCollectManualEspanol/ManualGICCollectEspanol.html)
+- [Bibliothèque de 84 000+ formulaires XLSForm gratuits (forms.gic.mx)](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=fr_landing)
+- Contact : [collect@gic.mx](mailto:collect@gic.mx)

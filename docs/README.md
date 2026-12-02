@@ -1,4 +1,11 @@
-# GIC Collect for IOS compatible with (Open Data Kit) ODK Collect 
+---
+title: "ODK Collect for iOS (iPhone & iPad) — Download GIC Collect"
+description: "GIC Collect is the iOS port of ODK Collect for iPhone and iPad. Collect offline field data with XLSForms, KoboToolbox, ONA, and ODK Central."
+---
+
+# GIC Collect for iOS — Compatible with ODK Collect & XLSForms
+
+[Download on the App Store (iPhone & iPad)](https://apps.apple.com/us/app/gic-collect/id1485932698) · [84,000+ Free XLSForm Templates](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=readme) · [Version française : Télécharger ODK Collect pour iPhone](https://gic.mx/Odk-Collect-for-IOS/telecharger-odk-collect-iphone.html)
 
 # About
 
@@ -15,7 +22,7 @@ Please let us know of any bugs you find when you test your forms. Also please se
 
 # Current features
 
-[All current features](https://dsalazarrojas.github.io/Odk-Collect-for-IOS/GIC%20Collect%20features.html)
+[All current features](https://gic.mx/Odk-Collect-for-IOS/GIC%20Collect%20features.html)
 
 # Examples
 

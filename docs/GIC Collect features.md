@@ -1,8 +1,13 @@
-# GIC Collect 1.0.14
+---
+title: "GIC Collect for iOS — ODK Collect & XLSForm Features for iPhone & iPad"
+description: "Download GIC Collect for iOS (iPhone & iPad): offline ODK Collect & KoboToolbox compatible app with XLSForm support, GPS, photos, repeating groups, and skip logic."
+---
 
-[GIC Collect examples](https://github.com/dsalazarrojas/Odk-Collect-for-IOS/tree/master/examples)
+# GIC Collect for iOS — ODK Collect & XLSForm Features
 
-# Download the app from the apple store
+[Download GIC Collect on the App Store (iPhone & iPad)](https://apps.apple.com/us/app/gic-collect/id1485932698) · [Browse 84,000+ Free XLSForm Templates](https://forms.gic.mx/?utm_source=gic_mx&utm_medium=features) · [GIC Collect examples](https://github.com/dsalazarrojas/Odk-Collect-for-IOS/tree/master/examples)
+
+# Download the app from the Apple App Store
 
 [https://apps.apple.com/mx/app/gic-collect/id1485932698](https://apps.apple.com/mx/app/gic-collect/id1485932698)
 

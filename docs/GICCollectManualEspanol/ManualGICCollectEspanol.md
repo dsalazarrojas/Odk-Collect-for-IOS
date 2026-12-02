@@ -1,3 +1,9 @@
+---
+title: "Manual de GIC Collect (Español) — ODK Collect para iOS (iPhone y iPad)"
+description: "Guía en español para usar GIC Collect en iPhone y iPad: conecta con ODK Central, KoboToolbox u ONA y recopila datos sin conexión con XLSForms."
+canonical_url: "https://gic.mx/GICCollectManualEspanol/ManualGICCollectEspanol.html"
+---
+
 # What’s new
 
 Keep informed of our news about the app and special offers
