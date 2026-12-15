@@ -1,6 +1,6 @@
 ---
-title: "Télécharger ODK Collect pour iPhone et iPad (iOS) — GIC Collect"
-description: "ODK Collect n'existe pas sur iOS : téléchargez GIC Collect sur l'App Store pour collecter vos formulaires XLSForm hors ligne sur iPhone et iPad (compatible KoboToolbox, ODK Central et ONA)."
+title: "Télécharger ODK Collect pour iPhone — GIC Collect (iOS)"
+description: "ODK Collect n’existe que sur Android : GIC Collect est l’alternative iOS compatible ODK Central, KoboToolbox et XLSForm, avec collecte hors ligne. Sur l’App Store."
 lang: fr
 ---
 
