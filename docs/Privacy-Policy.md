@@ -8,6 +8,10 @@ Your privacy is critically important to us. At GIC, we have a few fundamental pr
 
 Below is our Privacy Policy, which incorporates and clarifies these principles.
 
+## Website Analytics (gic.mx)
+
+Our websites (gic.mx and its subdomains) use Cloudflare Web Analytics to measure aggregate page views, visits, referrers, and approximate geography. Cloudflare Web Analytics is cookieless: it does not set analytics cookies, does not collect personal data, and does not track visitors across sites. The website does not load Google Analytics or set Google Analytics cookies.
+
 # Google API Services User Data Policy (GIC Collect)
 
 GIC Collect use of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.
