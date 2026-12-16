@@ -1,3 +1,8 @@
+## Website Analytics (gic.mx)
+
+Our websites (gic.mx and its subdomains) use Cloudflare Web Analytics to measure aggregate page views, visits, referrers, and approximate geography. Cloudflare Web Analytics is cookieless: it does not set analytics cookies, does not collect personal data, and does not track visitors across sites. The website does not load Google Analytics or set Google Analytics cookies.
+
+
 Your privacy is critically important to us. At GIC, we have a few fundamental principles:
 
 *   We are thoughtful about the personal information we ask you to provide and the personal information that we collect about you through the operation of our services.
