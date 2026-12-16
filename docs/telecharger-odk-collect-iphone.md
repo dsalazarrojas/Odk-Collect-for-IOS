@@ -2,6 +2,8 @@
 title: "Télécharger ODK Collect pour iPhone — GIC Collect (iOS)"
 description: "ODK Collect n’existe que sur Android : GIC Collect est l’alternative iOS compatible ODK Central, KoboToolbox et XLSForm, avec collecte hors ligne. Sur l’App Store."
 lang: fr
+hreflang_en: "https://gic.mx/"
+hreflang_fr: "https://gic.mx/Odk-Collect-for-IOS/telecharger-odk-collect-iphone.html"
 ---
 
 # Télécharger ODK Collect pour iPhone et iPad (iOS) : GIC Collect
