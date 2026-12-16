@@ -8,6 +8,9 @@
     <link rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 
 {% seo %}
+    {% if page.hreflang_en %}<link rel="alternate" hreflang="en" href="{{ page.hreflang_en }}" />{% endif %}
+    {% if page.hreflang_fr %}<link rel="alternate" hreflang="fr" href="{{ page.hreflang_fr }}" />{% endif %}
+    {% if page.hreflang_en %}<link rel="alternate" hreflang="x-default" href="{{ page.hreflang_en }}" />{% endif %}
     
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-BKTE0ZHPNS"></script>
